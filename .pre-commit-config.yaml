@@ -1,12 +1,31 @@
 default_install_hook_types:
   - commit-msg
+  - pre-commit
 
 default_language_version:
   python: python3.10
 
 fail_fast: true
 
+default_stages:
+  - pre-commit
+
 repos:
+  # ---- Python Code Quality ----
+  - repo: local
+    hooks:
+      - id: lint
+        name: Ruff lint
+        entry: just lint-check
+        language: system
+        pass_filenames: false
+
+      - id: format
+        name: Ruff format
+        entry: just format-check
+        language: system
+        pass_filenames: false
+
   # --- Standardize commit messages ---
   - repo: https://github.com/commitizen-tools/commitizen
     rev: v4.17.0
