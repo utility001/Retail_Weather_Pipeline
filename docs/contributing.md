@@ -45,3 +45,9 @@ uv run cz commit
 
 This command will walk you through a commitizen compliant message. 
 Precommit also validates commit messages against the convention. A non-conforming commit will be rejected at commit time.
+
+# Pull requests
+
+A pull request template is automatically applied when you open a PR.  
+Complete every section before submitting the PR.  
+Incomplete PR descriptions tend to slow down reviews
