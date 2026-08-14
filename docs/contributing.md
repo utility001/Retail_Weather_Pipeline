@@ -51,3 +51,11 @@ Precommit also validates commit messages against the convention. A non-conformin
 A pull request template is automatically applied when you open a PR.  
 Complete every section before submitting the PR.  
 Incomplete PR descriptions tend to slow down reviews
+
+
+# Merge Strategy and Branch Protection
+
+- All changes to `main` must be made through a pull request.
+- Direct pushes to `main` are disabled.
+- Squash merging is preferred. Think about this before creating branches. Focus no a single change or feature to avoid creating excessively large pull request
+- Branches must be up to date with `main` before they can be merged.
