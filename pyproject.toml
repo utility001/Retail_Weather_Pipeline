@@ -17,8 +17,33 @@ build-backend = "uv_build"
 dev = [
     "commitizen>=4.17.0",
     "pre-commit>=4.6.1",
-    "ruff>=0.16.3",
 ]
+
+[tool.ruff]
+line-length = 88
+
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes e.g. unused imports
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "SIM", # flake8-simplify
+]
+
+fixable = ["ALL"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["retail_weather_pipeline"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+indent-style = "space"
 
 [tool.commitizen]
 name = "cz_conventional_commits"
