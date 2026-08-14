@@ -1,0 +1,36 @@
+# Branching
+
+Branch names must follow this format - `<type>/<ticket-id>-<short-description>`
+
+The `<type>` must be one of the following
+| Prefix | When to use |
+|---|---|
+| `feature/` | New functionality |
+| `fix/` | Bug fix |
+| `refactor/` | Code improvement that does not impact behavior |
+| `chore/` | Maintainance tasks e.g Dependencies, Config, CI |
+| `hotfix/` | Urgent fix in prod |
+| `docs/` | Documentation changes |
+
+Note: 
++ Branch naming pattern is enforced using a `pre-push` hook
++ `<ticket-id>` is optional - It is used to tag the issue you are working on (f you are working on one)
+
+# Commits
+
+This repo uses the [conventional commits](https://www.conventionalcommits.org) standard and commit messags are enforced via `commitizen`.
+
+Instead of:
+
+```bash
+git commit
+```
+
+use:
+
+```bash
+uv run cz commit
+```
+
+This command will walk you through a commitizen compliant message. 
+Precommit also validates commit messages against the convention. A non-conforming commit will be rejected at commit time.
