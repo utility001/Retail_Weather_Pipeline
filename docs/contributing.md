@@ -1,3 +1,14 @@
+# Adding or updating a dependency
+
+Use `uv` to manage dependencies
+
+```bash
+uv add <package-name>          # Runtime dependency
+uv add --dev <packag-namee>    # dev-only dependency
+```
+
+Note: Always commit the updated `uv.lock` along with `pyproject.toml`. Changing one without the other breaks reproducibility.
+
 # Branching
 
 Branch names must follow this format - `<type>/<ticket-id>-<short-description>`
